@@ -2768,4 +2768,37 @@ font-size: 18px !important;
 }
 
 
+/* Pricing notice */
+
+.pricing-notice {
+    background-color: #fcf5f9;
+    color: #555;
+    text-align: center;
+    padding: 12px 24px;
+    margin-bottom: 32px;
+    font-size: 16px;
+    font-weight: 400;
+    line-height: 1.6;
+    letter-spacing: 0.15px;
+}
+
+.pricing-notice a {
+    color: #c35b9e;
+    text-decoration: underline;
+    text-underline-offset: 4px;
+    transition: color 0.2s ease;
+}
+
+.pricing-notice a:hover {
+    color: #a83d83;
+}
+
+@media (max-width: 576px) {
+    .pricing-notice {
+        padding: 12px 16px;
+        margin-bottom: 24px;
+        font-size: 12px;
+    }
+}
+
 
